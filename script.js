@@ -1,4 +1,4 @@
-// נבחרת הקריאה - כיתה ה' | JavaScript
+// נבחרת הקריאה - כיתה ו1' | JavaScript
 
 // ===== CONFIGURATION =====
 // Replace this URL with your Google Apps Script Web App URL
