@@ -3,155 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>נבחרת הקריאה - כיתה ו'1</title>
+    <title>הפעילות הסתיימה | חדר הכושר למוח</title>
     <link rel="stylesheet" href="style.css">
-<link rel="apple-touch-icon" href="icon-180.png">
-<link rel="manifest" href="manifest.json">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<<meta name="apple-mobile-web-app-title" content="דיווח קריאה">
-<meta name="theme-color" content="#FF6B6B">
+    <link rel="apple-touch-icon" href="icon-180.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="הפעילות הסתיימה">
+    <meta name="theme-color" content="#FF6B6B">
+    <style>
+        .completion-card { text-align: center; }
+        .completion-card h2 { margin-bottom: 1rem; }
+        .completion-year { font-weight: 700; color: #FF6B6B; margin-bottom: 1rem; }
+        .completion-message { font-size: 1.1rem; line-height: 1.8; }
+    </style>
 </head>
 <body>
     <div class="container">
-        <!-- Header Section -->
         <header class="header">
             <div class="logo">🧠💪</div>
-            <h1>נבחרת הקריאה של כיתה ו'1</h1>
+            <h1>הפעילות הסתיימה</h1>
             <p class="subtitle">חדר כושר למוח</p>
         </header>
 
-        <!-- Stats Banner -->
-        <div class="stats-banner">
-            <div class="stat-item">
-                <div class="stat-number" id="totalMinutes">0</div>
-                <div class="stat-label">דקות השבוע</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" id="todayReaders">0</div>
-                <div class="stat-label">אימנו היום</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" id="weeklyGoal">300</div>
-                <div class="stat-label">יעד השבוע</div>
-            </div>
-        </div>
+        <main class="form-container completion-card" aria-labelledby="completion-title">
+            <h2 id="completion-title">הפעילות הסתיימה</h2>
+            <p class="completion-year">מחזור תשפ״ו</p>
+            <p class="completion-message">כיתה יקרה, הפעילות של המחזור שלכם בחדר הכושר למוח הסתיימה. תודה על ההשתתפות, ההתמדה והקריאה לאורך השנה. מאחלים לכם הצלחה רבה בהמשך הדרך.</p>
+        </main>
 
-        <!-- Progress Bar -->
-        <div class="progress-container">
-            <div class="progress-bar" id="progressBar"></div>
-            <div class="progress-text" id="progressText">0%</div>
-        </div>
-
-        <!-- Main Form -->
-        <div class="form-container">
-            <h2>📝 דיווח אימון יומי</h2>
-            <p class="form-description">סימנת את אימון ה-10 דקות היום? מעולה! דווח/י עכשיו!</p>
-
-            <form id="readingForm">
-                <!-- Student Name -->
-                <div class="form-group">
-                    <label for="studentName">🙋‍♂️ מה שמך?</label>
-                    <select id="studentName" name="studentName" required>
-                    <option value="" disabled selected>בחר/י את שמך</option>
-                    <option value="שביט איזנברג">שביט איזנברג</option>
-                    <option value="מיה אלי">מיה אלי</option>
-                    <option value="נטע משה בן רבקה">נטע משה בן רבקה</option>
-                    <option value="מילה בק">מילה בק</option>
-                    <option value="ברוידה אלכסנדרה">ברוידה אלכסנדרה</option>
-                    <option value="עמית גולדברג">עמית גולדברג</option>
-                    <option value="מיכאלה גרין">מיכאלה גרין</option>
-                    <option value="אריאל דוד">אריאל דוד</option>
-                    <option value="אלכס יתום">אלכס יתום</option>
-                    <option value="כרמי כהן">כרמי כהן</option>
-                    <option value="רומי כהן">רומי כהן</option>
-                    <option value="אלעד ליפשיץ">אלעד ליפשיץ</option>
-                    <option value="מיה מנהיים">מיה מנהיים</option>
-                    <option value="נועם נבו">נועם נבו</option>
-                    <option value="תמר נבו">תמר נבו</option>
-                    <option value="אור סתיו">אור סתיו</option>
-                    <option value="אריאל פדרמן">אריאל פדרמן</option>
-                    <option value="מיכאלה פרטובי">מיכאלה פרטובי</option>
-                    <option value="עמית פרל">עמית פרל</option>
-                    <option value="מאיה קורין">מאיה קורין</option>
-                    <option value="דורי רון">דורי רון</option>
-                    <option value="רום שגב">רום שגב</option>
-                    <option value="תום שהם">תום שהם</option>
-                    <option value="נועה שוקרון">נועה שוקרון</option>
-                    <option value="אלין שיטרית">אלין שיטרית</option>
-                    <option value="דניאלה שינדלר">דניאלה שינדלר</option>
-                    <option value="יונתן שמשינס">יונתן שמשינס</option>
-                    <option value="יהונתן שקד">יהונתן שקד</option>
-                </select>
-                </div>
-
-                <!-- What did you read -->
-                <div class="form-group">
-                    <label for="readingMaterial">📚 מה קראת היום?</label>
-                    <input type="text" id="readingMaterial" name="readingMaterial" 
-                           placeholder="שם הספר / כתבה / קומיקס" required>
-                </div>
-
-                <!-- How did it feel -->
-                <div class="form-group">
-                    <label>💭 איך הרגשת באימון?</label>
-                    <div class="feeling-options">
-                        <label class="feeling-card">
-                            <input type="radio" name="feeling" value="easy" required>
-                            <div class="feeling-content">
-                                <div class="feeling-emoji">💪</div>
-                                <div class="feeling-text">הלך חלק</div>
-                            </div>
-                        </label>
-                        <label class="feeling-card">
-                            <input type="radio" name="feeling" value="hard" required>
-                            <div class="feeling-content">
-                                <div class="feeling-emoji">😓</div>
-                                <div class="feeling-text">היה קשה</div>
-                            </div>
-                        </label>
-                        <label class="feeling-card">
-                            <input type="radio" name="feeling" value="flow" required>
-                            <div class="feeling-content">
-                                <div class="feeling-emoji">🚀</div>
-                                <div class="feeling-text">הייתי בזרימה!</div>
-                            </div>
-                        </label>
-                    </div>
-                </div>
-
-                <!-- Optional AHA moment -->
-                <div class="form-group">
-                    <label for="ahaмомент">💡 רגע AHA! (אופציונלי)</label>
-                    <textarea id="ahaMoment" name="ahaMoment" 
-                              placeholder="משהו מעניין שקרה בקריאה? דמות שאהבת? רעיון מגניב?"></textarea>
-                </div>
-
-                <!-- Submit Button -->
-                <button type="submit" class="submit-btn" id="submitBtn">
-                    <span class="btn-text">🎯 שלח דיווח ותרום 10 דקות!</span>
-                </button>
-            </form>
-        </div>
-
-        <!-- Success Message -->
-        <div class="success-message" id="successMessage">
-            <div class="success-content">
-                <div class="success-icon">🎉</div>
-                <h2>כל הכבוד!</h2>
-                <p>תרמת <strong>10 דקות</strong> לנבחרת!</p>
-                <p class="success-subtitle">המורה תעדכן את לוח התוצאות בקרוב.</p>
-                <button class="close-btn" onclick="closeSuccessMessage()">סגור</button>
-            </div>
-        </div>
-
-        <!-- Footer -->
         <footer class="footer">
-            <p>💪 כל אימון מחזק אותנו! 📚</p>
-            <p class="footer-small">נבחרת הקריאה - כיתה ו'1</p>
+            <p>📚 תודה שקראתם והתמדתם לאורך השנה 💪</p>
+            <p class="footer-small">ארכיון מחזור תשפ״ו</p>
         </footer>
     </div>
-
-    <script src="script.js"></script>
 </body>
 </html>

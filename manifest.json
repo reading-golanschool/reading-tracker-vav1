@@ -1,7 +1,7 @@
 {
-  "name": "חדר כושר למוח",
-  "short_name": "קריאה",
-  "description": "נבחרת הקריאה - דיווח אימון יומי",
+  "name": "חדר כושר למוח - הפעילות הסתיימה",
+  "short_name": "הפעילות הסתיימה",
+  "description": "ארכיון מחזור תשפ״ו - הפעילות הסתיימה",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FF6B6B",
